@@ -1,0 +1,70 @@
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw OULAD data and generated processed data
+data/raw/*.csv
+data/raw/*.zip
+data/raw/OULAD.names
+data/processed/*.csv
+data/processed/*.parquet
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Saved models and preprocessing artifacts
+models/*.pkl
+models/*.joblib
+models/*
+!models/.gitkeep
+*.pkl
+*.joblib
+
+# Generated reports and figures
+reports/figures/*
+!reports/figures/.gitkeep
+
+# MLflow outputs
+mlruns/
+mlartifacts/
+
+# Feast generated local files
+feast_repo/.feast/
+feast_repo/data/
+feast_repo/registry.db
+feast_repo/online_store.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and local runtime files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Docker local overrides
+docker-compose.override.yml

@@ -1,0 +1,43 @@
+# Core data analysis
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+xgboost
+joblib
+
+# Parquet support
+pyarrow
+
+# Notebooks and Google Colab-friendly work
+jupyter
+ipykernel
+
+# Experiment tracking
+mlflow
+
+# Explainability
+shap
+
+# Feature store
+feast
+
+# Apps and API
+streamlit
+fastapi
+uvicorn[standard]
+pydantic
+
+# Testing
+pytest
+httpx
+
+# Utilities
+python-dotenv
+tqdm
